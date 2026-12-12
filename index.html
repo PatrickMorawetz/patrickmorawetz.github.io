@@ -1,193 +1,206 @@
-<!DOCTYPE html>
-<html lang="de">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Patrick Morawetz – Markenstratege und Gestalter, Wien</title><meta name="description" content="Markenstratege und Gestalter bei Supersonic SOS in Wien. Diese Seite zeigt nicht nur, was ich gemacht habe, sondern warum es so aussieht."><link rel="canonical" href="https://patrickmorawetz.github.io/"><meta name="theme-color" content="#0B0B0A"><meta property="og:type" content="website"><meta property="og:locale" content="de_AT"><meta property="og:site_name" content="Patrick Morawetz"><meta property="og:title" content="Patrick Morawetz – Markenstratege und Gestalter, Wien"><meta property="og:description" content="Markenstratege und Gestalter bei Supersonic SOS in Wien. Diese Seite zeigt nicht nur, was ich gemacht habe, sondern warum es so aussieht."><meta property="og:url" content="https://patrickmorawetz.github.io/"><meta property="og:image" content="https://patrickmorawetz.github.io/bilder/vorschau-teilen.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Markenstratege und Gestalter, Patrick Morawetz, Supersonic SOS, Wien"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Patrick Morawetz", "jobTitle": "Markenstratege und Gestalter", "url": "https://patrickmorawetz.github.io/", "image": "https://patrickmorawetz.github.io/bilder/vorschau-teilen.jpg", "email": "mailto:pmor@supersonic-sos.com", "worksFor": {"@type": "Organization", "name": "Supersonic SOS", "url": "https://www.supersonic-sos.com/"}, "address": {"@type": "PostalAddress", "addressLocality": "Wien", "addressCountry": "AT"}}</script><style>
+@font-face{font-family:"Anybody";src:url(fonts/anybody/anybody-latin-standard-normal.woff2) format("woff2");font-weight:100 900;font-stretch:50% 150%}
+@font-face{font-family:"Pamo";src:url(fonts/pamo/pamo.woff2) format("woff2")}
+:root{--bg:#0B0B0A;--fg:#F3F1EA;--mu:#918E86;--li:#2E2D2A;--ak:#FFD21F;--papier:#ECE9E2;--tinte:#121211;--rand:40px}
+*{box-sizing:border-box}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:"Anybody",sans-serif;font-size:18px;line-height:1.5;font-stretch:100%;-webkit-font-smoothing:antialiased}
+img,video{display:block;width:100%;height:auto;background:#1c1c1a}
+figure{margin:0;min-width:0}
+figcaption{font-size:13px;line-height:1.35;color:var(--mu);padding:8px 0 0}
+a{color:inherit}
+h1,h2{font-weight:700;font-stretch:50%;text-transform:uppercase;line-height:.8;margin:0;white-space:nowrap}
+h2{font-size:clamp(72px,19vw,300px)}
+.satz{font-size:clamp(28px,3vw,46px);line-height:1.04;font-weight:650;font-stretch:112%;margin:0 0 18px}
+.text{margin:0;font-size:18px}
 
-  <title>Patrick Morawetz – Künstler & Portfolio</title>
+.pin{position:relative}
+.buehne{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;isolation:isolate;background:#000}
+.wo{position:absolute;left:var(--rand);top:22px;z-index:4;font-size:28px;font-weight:700;font-stretch:50%;text-transform:uppercase;line-height:1;visibility:hidden}
+.offen .wo{visibility:visible}
+.decke{position:absolute;inset:0;z-index:2;background:#000;mix-blend-mode:multiply;display:grid;place-items:center}
+.decke h1,.decke h2{color:#fff;transform-origin:0 0}
+.vorn{position:absolute;inset:0;z-index:3;display:grid;place-items:center;pointer-events:none}
+.vorn h2{color:var(--fg);transform-origin:0 0}
+.vorn h1{color:var(--fg);transform-origin:0 0}
+.offen .decke,.offen .vorn{visibility:hidden}
+.band{position:absolute;left:0;top:0;height:100%;display:flex;align-items:center;gap:14px;width:max-content;padding-right:var(--rand);will-change:transform;--h:min(calc(100svh - 170px),640px)}
+.band figure{flex:none;position:relative;width:calc(var(--h)*var(--r))}
+.band figure.leit{width:min(calc(100vw - 2*var(--rand)),calc((100svh - 150px)*var(--r)))}
+.band figcaption{position:absolute;left:0;top:100%;width:100%}
+.leit figcaption{visibility:hidden}.offen .leit figcaption{visibility:visible}
+.wort{flex:none;width:min(470px,80vw);margin-right:44px}
+.band .nah{position:absolute;right:4%;bottom:5%;width:60%;border:1px solid var(--tinte);box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.notiz{flex:none;align-self:flex-end;margin:0 6px calc((100svh - var(--h))/2 + 6px) 46px;font-family:"Pamo",cursive;font-size:30px;line-height:1.05;color:var(--ak);width:5.2em;rotate:-4deg}
 
-  <!-- SEO-Meta-Tags -->
-  <meta name="description" content="Offizielles Portfolio von Patrick Morawetz – Künstlerische Arbeiten, Projekte und visuelle Werke. Entdecken Sie Gemälde, Zeichnungen und Kunstprojekte." />
-  <meta name="keywords" content="Patrick Morawetz, Kunst, Portfolio, Künstler, Malerei, Zeichnungen, Kunstwerke, Galerie" />
-  <meta name="author" content="Patrick Morawetz" />
+.titel{--bh:min(46svh,540px);--leiste:clamp(54px,8svh,92px);--pr:max(clamp(40px,5vw,110px),calc(50vw - 940px))}
+.titel .buehne{background:#000;color:var(--tinte)}
+.titel h1 span{display:block}
+.titel .grund{position:absolute;inset:0;z-index:1;background:var(--ak)}
+.titel .komp{position:absolute;inset:0;will-change:transform;display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto;column-gap:clamp(32px,4vw,90px);row-gap:clamp(26px,5svh,60px);align-content:center;align-items:start;padding:0 var(--pr) var(--leiste)}
+.titel .gross{grid-column:1;grid-row:1;margin:0;font-weight:700;font-stretch:50%;text-transform:uppercase;line-height:.82;white-space:nowrap}
+.titel .gross span{display:block}
+.titel .neben{grid-column:2;grid-row:1/3;display:flex;flex-direction:column;gap:34px}
+.titel .bildnis{flex:none;width:calc(var(--bh)*.75)}
+.titel .auftakt{font-family:"Pamo",cursive;margin:0;white-space:nowrap;line-height:1.08;rotate:-4deg;font-size:clamp(26px,2.1vw,38px);align-self:flex-end}
+.titel .wer{grid-column:1;grid-row:2;display:grid;grid-template-columns:auto minmax(0,27em);column-gap:clamp(28px,4vw,80px);align-items:start}
+.titel .ort{margin:0;font-weight:650;font-stretch:112%;font-size:clamp(22px,2vw,38px);line-height:1.05}
+.titel .text{max-width:27em;font-size:clamp(18px,1.25vw,22px)}
+.teile{position:absolute;left:0;right:0;bottom:0;height:var(--leiste);background:#000;padding:0 var(--pr);display:flex;justify-content:space-between;align-items:center;gap:6px 20px}
+.teile a{font-weight:700;font-stretch:50%;text-transform:uppercase;text-decoration:none;line-height:1;color:var(--ak);font-size:clamp(22px,2.1vw,42px)}
+.teile a:hover{color:var(--fg)}
 
-  <meta name="google-site-verification" content="jhMiLenOyr6d821m75Y3GG9-eWkV9TpEzQVU6VkCpDs" />
+.schluss{max-width:1440px;margin:0 auto;padding:150px var(--rand) 120px}
+.schluss h2{white-space:normal;margin:0 0 44px -.03em}
+.wege{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.weg{display:flex;flex-direction:column;text-decoration:none}
+.weg figure{aspect-ratio:4/3;display:flex;align-items:flex-end}
+.weg h3{font-size:clamp(24px,2.3vw,34px);line-height:1.05;font-weight:650;font-stretch:112%;margin:20px 0 10px}
+.weg p{margin:0 0 16px;max-width:26em}
+.weg .link{margin-top:auto;padding-top:12px;border-top:1px solid var(--li);font-size:15px;font-weight:600}
+.weg .link::after{content:" \2192";color:var(--ak)}
+.weg .leer{color:var(--mu)}.weg .leer::after{content:""}
+a.weg:hover .link{color:var(--ak);border-color:var(--ak)}
+.kontakt{margin:84px 0 0;padding-top:16px;border-top:1px solid var(--li);color:var(--mu);font-size:15px}
 
-  <!-- Open Graph (für Social Media) -->
-  <meta property="og:title" content="Patrick Morawetz – Künstler & Portfolio" />
-  <meta property="og:description" content="Künstlerisches Portfolio von Patrick Morawetz mit einer Auswahl seiner Werke und Projekte." />
-  <meta property="og:image" content="https://patrickmorawetz.github.io/images/bild01.JPG" />
-  <meta property="og:url" content="https://patrickmorawetz.github.io" />
-  <meta property="og:type" content="website" />
+.ruhig .buehne{position:static;height:auto;overflow-x:auto;background:none}
+.ruhig .titel .buehne{display:flex;flex-direction:column;background:var(--ak)}
+.ruhig .titel .decke{order:-1}
+.ruhig .titel .grund{position:relative;min-height:90svh}
+.ruhig .decke{position:static;mix-blend-mode:normal;background:none;place-items:start;padding:70px var(--rand) 0}
+.ruhig .titel .decke h1{color:var(--tinte);font-size:clamp(64px,15vw,260px)}
+.ruhig .vorn,.ruhig .wo{display:none}
+.ruhig .band{position:static;height:auto;padding:24px var(--rand) 70px;--h:420px}
+.ruhig .leit figcaption{visibility:visible}
+.ruhig .notiz{margin-bottom:20px}
 
-  <!-- Favicon -->
-  <link rel="icon" type="image/jpeg" href="images/bild01.JPG" />
-
-  <link rel="stylesheet" href="style.css" />
-</head>
-
-<body>
-  <header>
-    <h1>Patrick Morawetz</h1>
-    <p>PORTFOLIO</p>
-  </header>
-
-  <section class="gallery">
-    <a href="#img01"><img src="images/bild01.JPG" alt="Werk 1" /></a>
-    <a href="#img02"><img src="images/bild02.JPG" alt="Werk 2" /></a>
-    <a href="#img03"><img src="images/bild03.JPG" alt="Werk 3" /></a>
-    <a href="#img04"><img src="images/bild04.JPG" alt="Werk 4" /></a>
-    <a href="#img05"><img src="images/bild05.JPG" alt="Werk 5" /></a>
-    <a href="#img06"><img src="images/bild06.JPG" alt="Werk 6" /></a>
-    <a href="#img07"><img src="images/bild07.JPG" alt="Werk 7" /></a>
-    <a href="#img08"><img src="images/bild08.JPG" alt="Werk 8" /></a>
-    <a href="#img09"><img src="images/bild09.JPG" alt="Werk 9" /></a>
-    <a href="#img10"><img src="images/bild10.JPG" alt="Werk 10" /></a>
-    <a href="#img11"><img src="images/bild11.JPG" alt="Werk 11" /></a>
-    <a href="#img12"><img src="images/bild12.JPG" alt="Werk 12" /></a>
-    <a href="#img13"><img src="images/bild13.JPG" alt="Werk 13" /></a>
-    <a href="#img14"><img src="images/bild14.JPG" alt="Werk 14" /></a>
-    <a href="#img15"><img src="images/bild15.JPG" alt="Werk 15" /></a>
-    <a href="#img16"><img src="images/bild16.JPG" alt="Werk 16" /></a>
-    <a href="#img17"><img src="images/bild17.JPG" alt="Werk 17" /></a>
-    <a href="#img18"><img src="images/bild18.JPG" alt="Werk 18" /></a>
-    <a href="#img19"><img src="images/bild19.JPG" alt="Werk 19" /></a>
-    <a href="#img20"><img src="images/bild20.JPG" alt="Werk 20" /></a>
-    <a href="#img21"><img src="images/bild21.JPG" alt="Werk 21" /></a>
-    <a href="#img22"><img src="images/bild22.JPG" alt="Werk 22" /></a>
-    <a href="#img23"><img src="images/bild23.JPG" alt="Werk 23" /></a>
-    <a href="#img24"><img src="images/bild24.JPG" alt="Werk 24" /></a>
-    <a href="#img25"><img src="images/bild25.JPG" alt="Werk 25" /></a>
-  </section>
-
-  <!-- Lightbox-Divs -->
-  <div class="lightbox" id="img01">
-    <a href="#" class="close"></a>
-    <img src="images/bild01.JPG" alt="Werk 1 Großansicht" />
-  </div>
-
-  <div class="lightbox" id="img02">
-    <a href="#" class="close"></a>
-    <img src="images/bild02.JPG" alt="Werk 2 Großansicht" />
-  </div>
-
-  <div class="lightbox" id="img03">
-    <a href="#" class="close"></a>
-    <img src="images/bild03.JPG" alt="Werk 3 Großansicht" />
-  </div>
-
-  <div class="lightbox" id="img04">
-    <a href="#" class="close"></a>
-    <img src="images/bild04.JPG" alt="Werk 4 Großansicht" />
-  </div>
-
-  <div class="lightbox" id="img05">
-    <a href="#" class="close"></a>
-    <img src="images/bild05.JPG" alt="Werk 5 Großansicht" />
-  </div>
-
-  <div class="lightbox" id="img06">
-    <a href="#" class="close"></a>
-    <img src="images/bild06.JPG" alt="Werk 6 Großansicht" />
-  </div>
-
-  <div class="lightbox" id="img07">
-    <a href="#" class="close"></a>
-    <img src="images/bild07.JPG" alt="Werk 7 Großansicht" />
-  </div>
-
-  <div class="lightbox" id="img08">
-    <a href="#" class="close"></a>
-    <img src="images/bild08.JPG" alt="Werk 8 Großansicht" />
-  </div>
-
-  <div class="lightbox" id="img09">
-    <a href="#" class="close"></a>
-    <img src="images/bild09.JPG" alt="Werk 9 Großansicht" />
-  </div>
-
-  <div class="lightbox" id="img10">
-    <a href="#" class="close"></a>
-    <img src="images/bild10.JPG" alt="Werk 10 Großansicht" />
-  </div>
-
-  <div class="lightbox" id="img11">
-    <a href="#" class="close"></a>
-    <img src="images/bild11.JPG" alt="Werk 11 Großansicht" />
-  </div>
-
-  <div class="lightbox" id="img12">
-    <a href="#" class="close"></a>
-    <img src="images/bild12.JPG" alt="Werk 12 Großansicht" />
-  </div>
-
-  <div class="lightbox" id="img13">
-    <a href="#" class="close"></a>
-    <img src="images/bild13.JPG" alt="Werk 13 Großansicht" />
-  </div>
-
-  <div class="lightbox" id="img14">
-    <a href="#" class="close"></a>
-    <img src="images/bild14.JPG" alt="Werk 14 Großansicht" />
-  </div>
-
-  <div class="lightbox" id="img15">
-    <a href="#" class="close"></a>
-    <img src="images/bild15.JPG" alt="Werk 15 Großansicht" />
-  </div>
-
-  <div class="lightbox" id="img16">
-    <a href="#" class="close"></a>
-    <img src="images/bild16.JPG" alt="Werk 16 Großansicht" />
-  </div>
-
-  <div class="lightbox" id="img17">
-    <a href="#" class="close"></a>
-    <img src="images/bild17.JPG" alt="Werk 17 Großansicht" />
-  </div>
-
-  <div class="lightbox" id="img18">
-    <a href="#" class="close"></a>
-    <img src="images/bild18.JPG" alt="Werk 18 Großansicht" />
-  </div>
-
-  <div class="lightbox" id="img19">
-    <a href="#" class="close"></a>
-    <img src="images/bild19.JPG" alt="Werk 19 Großansicht" />
-  </div>
-
-  <div class="lightbox" id="img20">
-    <a href="#" class="close"></a>
-    <img src="images/bild20.JPG" alt="Werk 20 Großansicht" />
-  </div>
-
-  <div class="lightbox" id="img21">
-    <a href="#" class="close"></a>
-    <img src="images/bild21.JPG" alt="Werk 21 Großansicht" />
-  </div>
-
-  <div class="lightbox" id="img22">
-    <a href="#" class="close"></a>
-    <img src="images/bild22.JPG" alt="Werk 22 Großansicht" />
-  </div>
-
-  <div class="lightbox" id="img23">
-    <a href="#" class="close"></a>
-    <img src="images/bild23.JPG" alt="Werk 23 Großansicht" />
-  </div>
-
-  <div class="lightbox" id="img24">
-    <a href="#" class="close"></a>
-    <img src="images/bild24.JPG" alt="Werk 24 Großansicht" />
-  </div>
-
-  <div class="lightbox" id="img25">
-    <a href="#" class="close"></a>
-    <img src="images/bild25.JPG" alt="Werk 25 Großansicht" />
-  </div>
-
-  <footer>
-    <p>Kontakt: <a href="mailto:patrick.morawetz@gmail.com">patrick.morawetz@gmail.com</a></p>
-  </footer>
-</body>
-</html>
+@media(max-width:800px){
+ :root{--rand:18px}
+ h2{font-size:26vw}
+ .wo{font-size:25px;top:18px}
+ .band{gap:8px;--h:min(calc(100svh - 230px),480px)}
+ .band figure{width:min(calc(var(--h)*var(--r)),calc(100vw - 2*var(--rand)))}
+ .wort{width:80vw;margin-right:28px}
+ .text{font-size:16px;line-height:1.45}
+ .notiz{font-size:26px;margin-left:26px}
+ .titel{--bh:min(28svh,280px);--leiste:76px;--pr:var(--rand)}
+ .titel .komp{grid-template-columns:minmax(0,1fr);grid-template-rows:auto;row-gap:24px}
+ .titel .gross,.titel .neben,.titel .wer{grid-column:1;grid-row:auto}
+ .titel .neben{flex-direction:row;align-items:flex-end;gap:20px}
+ .titel .auftakt{font-size:22px;align-self:center}
+ .titel .wer{display:block;margin-top:14px}
+ .titel .ort{font-size:21px;margin-bottom:10px}
+ .titel .text{font-size:16px;line-height:1.45}
+ .teile{display:grid;grid-template-columns:repeat(4,max-content);justify-content:space-between;align-content:center;gap:8px 12px}
+ .teile a{font-size:23px}
+ .schluss{padding:96px var(--rand) 80px}
+ .wege{grid-template-columns:1fr;gap:56px}.weg figure{aspect-ratio:auto}
+ .kontakt{margin-top:56px}
+}
+</style></head><body>
+<header class="pin titel"><div class="buehne"><div class="grund"><div class="komp">
+<p class="gross"><span>Markenstratege</span><span>und Gestalter</span></p>
+<div class="neben"><figure class="bildnis"><img src="bilder/patrick-sw.jpg" alt="Patrick Morawetz"></figure><p class="auftakt">Sich bewegen,<br>bewegt werden,<br>etwas bewegen.</p></div>
+<div class="wer"><p class="ort">Supersonic SOS, Wien</p><p class="text">Diese Seite zeigt nicht nur, was ich gemacht habe, sondern warum es so aussieht. Jeder Teil beginnt damit, woher etwas bei mir kommt, und zeigt dann, was in der Arbeit daraus wird.</p></div>
+<nav class="teile"><a href="#teil-1">Bewegung</a><a href="#teil-2">Hand</a><a href="#teil-3">Konstruktion</a><a href="#teil-4">Raum</a><a href="#teil-5">Bewegtbild</a><a href="#teil-6">Supersonic</a><a href="#teil-7">Leinwand</a></nav></div></div>
+<div class="decke"><h1><span>PAT<span class="a" style="display:inline">R</span>ICK</span><span>MORAWETZ</span></h1></div>
+<div class="vorn" aria-hidden="true"><h1><span>PATRICK</span><span>MORAWETZ</span></h1></div>
+</div></header>
+<section class="pin" id="teil-1"><div class="buehne"><div class="wo">Bewegung</div><div class="decke"><h2><span class="b">B</span><span class="b">e</span><span class="b">w</span><span class="b">e</span><span class="b">g</span><span class="b">u</span><span class="b">n</span><span class="b">g</span></h2></div><div class="vorn" aria-hidden="true"><h2>Bewegung</h2></div><div class="band"><figure class="leit" style="--r:1.682"><img src="bilder/sprung-handstand.jpg" alt=""><figcaption>Handstand, 2018</figcaption></figure><div class="wort"><p class="satz">Oft kopfüber.</p><p class="text">Freerunning, Red Bull Art of Motion, die ape academy. Für mich war das nie Sport nach Regelbuch, sondern eine Art, auf Dinge zu schauen. Wer oft kopfüber war, sucht auch bei einer Aufgabe zuerst den anderen Blickwinkel.</p></div><p class="notiz">woher es kommt</p><figure style="--r:1.502"><img src="bilder/sprung-karlskirche.jpg" alt=""><figcaption>Karlskirche, Foto: Max Tyler</figcaption></figure><p class="notiz">was daraus wird</p><figure style="--r:0.800"><img src="bilder/343-stadt.jpg" alt=""><figcaption>Supersonic 343, eigenes Foto</figcaption></figure><figure style="--r:0.800"><img src="bilder/343-schnell.jpg" alt=""><figcaption>Supersonic 343, eigenes Foto</figcaption></figure><figure style="--r:0.799"><img src="bilder/ammersin-limoncello.jpg" alt=""><figcaption>Ammersin: Die Flasche steht, der Raum steht kopf</figcaption></figure></div></div></section>
+<section class="pin" id="teil-2"><div class="buehne"><div class="wo">Hand</div><div class="decke"><h2><span class="b">H</span><span class="b">a</span><span class="b">n</span><span class="b">d</span></h2></div><div class="vorn" aria-hidden="true"><h2>Hand</h2></div><div class="band"><figure class="leit" style="--r:1.500"><img src="bilder/haende.jpg" alt=""><figcaption>Nach der Arbeit, ca. 2013</figcaption></figure><div class="wort"><p class="satz">Meistens fängt es mit der Hand an.</p><p class="text">Bevor etwas am Rechner landet, habe ich es oft schon in der Hand gehabt: gezeichnet, gedruckt oder gebaut. Das gilt auch dann, wenn am Ende eine Datei herauskommt.</p></div><p class="notiz">woher es kommt</p><figure style="--r:1.503"><img src="bilder/pinselschrift.jpg" alt=""><figcaption>Pinselschrift im Atelier</figcaption></figure><p class="notiz">was daraus wird</p><figure style="--r:0.801"><img src="bilder/sos-texturen.jpg" alt=""><figcaption>Tintenflächen als Bildwelt für Supersonic SOS</figcaption></figure><figure style="--r:0.800"><img src="bilder/manfred-shirt-petrol.jpg" alt=""><figcaption>According to Manfred, Motiv für Vertex</figcaption></figure><figure style="--r:0.800"><img src="bilder/kreissatz-papier.jpg" alt=""><img class="nah" src="bilder/pamo-nah.jpg" style="" alt=""><figcaption>Pamo: meine Handschrift als echte Schrift (OpenType), hier in „According to Manfred“</figcaption></figure></div></div></section>
+<section class="pin" id="teil-3"><div class="buehne"><div class="wo">Konstruktion</div><div class="decke"><h2><span class="b">K</span><span class="b">o</span><span class="b">n</span><span class="b">s</span><span class="b">t</span><span class="b">r</span><span class="b">u</span><span class="b">k</span><span class="b">t</span><span class="b">i</span><span class="b">o</span><span class="b">n</span></h2></div><div class="vorn" aria-hidden="true"><h2>Konstruktion</h2></div><div class="band"><figure class="leit" style="--r:1.503"><img src="bilder/wand-fluegel.jpg" alt=""><figcaption>Wand: Ein Vogel löst sich in Einzelteile auf</figcaption></figure><div class="wort"><p class="satz">Oft will ich es nachrechnen können.</p><p class="text">In der Malerei entsteht ein Bild aus einem Gefühl, das stimmen muss. Im Design baue ich es begründet: berechnet und konstruiert, mit Fluchtpunkten oder in 3D. Einfach erzeugen lassen will ich es in beiden Fällen nicht.</p></div><p class="notiz">was daraus wird</p><figure style="--r:1.051"><img src="bilder/fischauge-strasse.jpg" alt=""><figcaption>Ahead of the noise: 3D-Szene, per Formel ins Fischauge umgerechnet</figcaption></figure><figure style="--r:1.599"><img src="bilder/vertex-wortmarke.jpg" alt=""><img class="nah" src="bilder/vertex-flach.jpg" style="left:4%;top:6%;bottom:auto;width:38%" alt=""><figcaption>Vertex: die Wortmarke aus Grundformen, flach und als Objekt</figcaption></figure><figure style="--r:1.000"><img src="bilder/unspoken-lines.jpg" alt=""><figcaption>Unspoken Lines: ein Satz, nach fester Regel in Kreise übersetzt (Prototyp)</figcaption></figure><figure style="--r:0.800"><img src="bilder/343-kippbild.jpg" alt=""><figcaption>Supersonic 343: Würfel oder Treppe, je nach Blick</figcaption></figure><figure style="--r:0.578"><img src="bilder/entropy.jpg" alt=""><figcaption>Entropy: dieselben Teile, nur die Ordnung geht</figcaption></figure></div></div></section>
+<section class="pin" id="teil-4"><div class="buehne"><div class="wo">Raum</div><div class="decke"><h2><span class="b">R</span><span class="b">a</span><span class="b">u</span><span class="b">m</span></h2></div><div class="vorn" aria-hidden="true"><h2>Raum</h2></div><div class="band"><figure class="leit" style="--r:1.503"><img src="bilder/wand-lokal-schrift.jpg" alt=""><figcaption>Lokal</figcaption></figure><div class="wort"><p class="satz">Räume, in denen man stehen bleibt.</p><p class="text">Lokale, Hallen und Büros habe ich an der Wand gestaltet. Heute entstehen Räume auch am Rechner, als 3D-Szene mit Licht, Material und Kamera. Aus der Fotografie kommt dabei der Blick dafür, wo jemand steht und woher das Licht fällt.</p></div><p class="notiz">an der Wand</p><figure style="--r:1.503"><img src="bilder/wand-pfau.jpg" alt=""><figcaption>Bar</figcaption></figure><figure style="--r:1.520"><img src="bilder/wand-club.jpg" alt=""><figcaption>Wand, Club</figcaption></figure><figure style="--r:1.374"><img src="bilder/wand-buero.jpg" alt=""><figcaption>Büro</figcaption></figure><p class="notiz">am Rechner</p><figure style="--r:1.777"><img src="bilder/hangar-343.jpg" alt=""><figcaption>Bell X-1 im Hangar</figcaption></figure><figure style="--r:0.800"><img src="bilder/manfred-fisch.jpg" alt=""><figcaption>According to Manfred, Apartment 343</figcaption></figure><figure style="--r:1.777"><img src="bilder/radar-labor.jpg" alt=""><figcaption>Radar</figcaption></figure></div></div></section>
+<section class="pin" id="teil-5"><div class="buehne"><div class="wo">Bewegtbild</div><div class="decke"><h2><span class="b">B</span><span class="b">e</span><span class="b">w</span><span class="b">e</span><span class="b">g</span><span class="b">t</span><span class="b">b</span><span class="b">i</span><span class="b">l</span><span class="b">d</span></h2></div><div class="vorn" aria-hidden="true"><h2>Bewegtbild</h2></div><div class="band"><figure class="leit" style="--r:1.778"><video src="filme/film-343.mp4" muted loop playsinline preload="metadata"></video><figcaption>Supersonic 343, Imagefilm (Animatic, Dezember 2026)</figcaption></figure><div class="wort"><p class="satz">Manches muss sich bewegen.</p><p class="text">Aus Szenen, die ich am Rechner baue, werden kurze Filme. Nicht alles davon ist fertig; der Film zu 343 ist noch ein Animatic.</p></div><p class="notiz">für eigene Marken</p><figure style="--r:1.778"><video src="filme/unisonic.mp4" muted loop playsinline preload="metadata"></video><figcaption>Unisonic</figcaption></figure><figure style="--r:1.778"><video src="filme/radar.mp4" muted loop playsinline preload="metadata"></video><figcaption>Radar</figcaption></figure><figure style="--r:1.778"><video src="filme/wuerfel-launen.mp4" muted loop playsinline preload="metadata"></video><figcaption>Supersonic 343: bis der Würfel eine Laune hat</figcaption></figure></div></div></section>
+<section class="pin" id="teil-6"><div class="buehne"><div class="wo">Supersonic</div><div class="decke"><h2><span class="b">S</span><span class="b">u</span><span class="b">p</span><span class="b">e</span><span class="b">r</span><span class="b">s</span><span class="b">o</span><span class="b">n</span><span class="b">i</span><span class="b">c</span></h2></div><div class="vorn" aria-hidden="true"><h2>Supersonic</h2></div><div class="band"><figure class="leit" style="--r:1.600"><img src="bilder/abdruck.jpg" alt=""><figcaption>Supersonic SOS: Messwerte als Skulptur, Leistungsprofil</figcaption></figure><div class="wort"><p class="satz">Das alles arbeitet für Marken.</p><p class="text">Seit 2025 bin ich Markenstratege bei Supersonic SOS in Wien. In der Agentur entwickle ich Marken für unsere Kunden, von der Strategie bis zum Auftritt. Daneben bauen wir eigene Marken auf.</p></div><p class="notiz">in der Agentur</p><figure style="--r:0.563"><img src="bilder/sos-foto.jpg" alt=""><figcaption>Supersonic SOS, Sujet</figcaption></figure><figure style="--r:0.799"><img src="bilder/audio-danube.jpg" alt=""><figcaption>Audio Danube</figcaption></figure><figure style="--r:0.799"><img src="bilder/stoff.jpg" alt=""><figcaption>Stoff & so</figcaption></figure><figure style="--r:0.563"><img src="bilder/ammersin-tatratea.jpg" alt=""><figcaption>Ammersin</figcaption></figure><p class="notiz">eigene Marken</p><figure style="--r:1.600"><img src="bilder/vertex-shop.jpg" alt=""><figcaption>Vertex, Shop</figcaption></figure><figure style="--r:0.800"><img src="bilder/343-ahead.jpg" alt=""><figcaption>Supersonic 343</figcaption></figure></div></div></section>
+<section class="pin" id="teil-7"><div class="buehne"><div class="wo">Leinwand</div><div class="decke"><h2><span class="b">L</span><span class="b">e</span><span class="b">i</span><span class="b">n</span><span class="b">w</span><span class="b">a</span><span class="b">n</span><span class="b">d</span></h2></div><div class="vorn" aria-hidden="true"><h2>Leinwand</h2></div><div class="band"><figure class="leit" style="--r:1.388"><img src="bilder/leinwand-portraet.jpg" alt=""><figcaption>Im Atelier</figcaption></figure><div class="wort"><p class="satz">Vom Malen komme ich nicht los. Ich will es auch nicht.</p><p class="text">Es ist kein Ausgleich zur Arbeit, sondern der Boden, auf dem sie steht. Ich male allein und gemeinsam mit Bruno Goldmann; die gemeinsamen Bilder verkaufen wir als Goldmann &amp; Morawetz.</p></div><p class="notiz">Leinwand</p><figure style="--r:0.819"><img src="bilder/leinwand-1740.jpg" alt=""><figcaption>Leinwand</figcaption></figure><figure style="--r:0.709"><img src="bilder/leinwand-1741.jpg" alt=""><figcaption>Leinwand</figcaption></figure><figure style="--r:1.400"><img src="bilder/leinwand-1742.jpg" alt=""><figcaption>Leinwand</figcaption></figure><p class="notiz">Wand</p><figure style="--r:1.027"><img src="bilder/wand-augustin.jpg" alt=""><figcaption>Augustin, Wien</figcaption></figure><figure style="--r:1.358"><img src="bilder/wand-kolibri.jpg" alt=""><figcaption>Wandbild mit Kolibri, in Arbeit</figcaption></figure><p class="notiz">Goldmann &amp; Morawetz</p><figure style="--r:1.333"><img src="bilder/duo-blick.jpg" alt=""><figcaption>Mit Bruno Goldmann, Dezember 2026</figcaption></figure><figure style="--r:0.864"><img src="bilder/gm-1736.jpg" alt=""><figcaption>Goldmann &amp; Morawetz</figcaption></figure></div></div></section>
+<section class="schluss"><h2>Zusammen arbeiten</h2>
+<div class="wege">
+<a class="weg" href="https://www.supersonic-sos.com/"><figure><img src="bilder/abdruck-nah.jpg" loading="lazy" alt=""></figure><h3>Marke und Auftritt</h3><p>Markenstrategie und Gestaltung, vom Zeichen bis zur Website. Das mache ich bei Supersonic SOS in Wien.</p><span class="link">supersonic-sos.com</span></a>
+<a class="weg" href="mailto:pmor@supersonic-sos.com?subject=Schichtwechsel"><figure><img src="bilder/leinwand-portraet.jpg" loading="lazy" alt=""></figure><h3>Schichtwechsel</h3><p>Ein Malerei-Workshop für Teams. Alle beginnen ein Bild, dann werden die Leinwände getauscht, und am Ende hängen Bilder, an denen jede und jeder gemalt hat.</p><span class="link">Anfragen: pmor@supersonic-sos.com</span></a>
+<a class="weg" href="https://patrickmorawetz.github.io/goldmann-morawetz/"><figure><img src="bilder/duo-atelier.jpg" loading="lazy" alt="Bruno Goldmann und Patrick Morawetz im Atelier"></figure><h3>Ein Bild für eure Wand</h3><p>Bruno Goldmann und ich malen gemeinsam auf denselben Leinwänden, Schicht für Schicht. Die Bilder kann man kaufen.</p><span class="link">Goldmann &amp; Morawetz</span></a>
+</div>
+<p class="kontakt">Kontakt: <a href="mailto:pmor@supersonic-sos.com">pmor@supersonic-sos.com</a></p></section>
+<script>
+const ruhig = matchMedia('(prefers-reduced-motion: reduce)').matches || new URLSearchParams(location.search).has('ruhig');
+if (ruhig) document.documentElement.classList.add('ruhig');
+const klemme = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const pins = [...document.querySelectorAll('.pin')];
+const glatt = t => t * t * (3 - 2 * t);
+function einrichten(s) {
+  if (s.classList.contains('titel')) return titelEin(s);
+  const hs = s.querySelectorAll('h2'), h = hs[0], b = s.querySelector('.band'), l = s.querySelector('.leit');
+  hs.forEach(x => { x.style.transform = 'none'; x.style.fontSize = ''; });
+  b.style.transform = 'none'; b.style.paddingLeft = '0'; l.style.marginRight = '0';
+  // Wort nie breiter als das Leitbild, sonst verschwinden Buchstaben neben dem Foto
+  const r = document.createRange(); r.selectNodeContents(h);
+  const w = r.getBoundingClientRect().width, max = l.offsetWidth * 0.9;
+  if (w > max) { const f = parseFloat(getComputedStyle(h).fontSize) * max / w; hs.forEach(x => x.style.fontSize = f + 'px'); }
+  // Patrick 12.12.: Zoom in die Schirmmitte. Tor ist der senkrechte Stamm, der der Wortmitte am nächsten liegt
+  // (Anteil der Buchstabenbreite); er wandert während der Fahrt genau in die Mitte der Bühne.
+  const STAMM = { B: .17, D: .17, E: .17, F: .17, H: .17, K: .17, L: .17, M: .17, N: .17, P: .17, R: .17, U: .17, I: .5, T: .5 };
+  const rh = h.getBoundingClientRect(), mitte = rh.left + rh.width / 2;
+  let ra = null, sx = 0, best = 1e9;
+  s.querySelectorAll('.decke .b').forEach(x => { const f = STAMM[x.textContent.toUpperCase()]; if (f === undefined) return; const r = x.getBoundingClientRect(), px = r.left + r.width * f;
+    if (Math.abs(px - mitte) < best) { best = Math.abs(px - mitte); ra = r; sx = px; } });
+  hs.forEach(x => x.style.transformOrigin = (sx - rh.left) + 'px ' + (ra.top - rh.top + ra.height * 0.5) + 'px');
+  const rb = s.querySelector('.buehne').getBoundingClientRect();
+  s._dx = rb.width / 2 - (sx - rb.left); s._dy = rb.height / 2 - (ra.top - rb.top + ra.height * 0.5);
+  s._Z = Math.max(60, 1.5 * Math.hypot(innerWidth, innerHeight) / (ra.width * 0.26));
+  const pl = (innerWidth - l.offsetWidth) / 2;
+  b.style.paddingLeft = pl + 'px'; l.style.marginRight = (pl + 40) + 'px';
+  b.querySelectorAll('.notiz').forEach(n => { const f = n.nextElementSibling; if (f) n.style.marginBottom = ((b.clientHeight - f.offsetHeight) / 2 + 6) + 'px'; });
+  s._z = innerHeight * 1.5; s._b = Math.max(0, b.scrollWidth - innerWidth); s._s = s._b / 1.5;
+  s.style.height = (innerHeight + s._z + s._s) + 'px';
+}
+function szene(s, p) {
+  if (s.classList.contains('titel')) return titelSzene(s, p);
+  const y = p * (s._z + s._s), e = klemme(y / (s._z * 0.85));
+  const k = glatt(klemme(e / 0.45));
+  const z = 'translate(' + (s._dx * k).toFixed(1) + 'px,' + (s._dy * k).toFixed(1) + 'px) scale(' + Math.pow(s._Z, e * e * (1.6 - 0.6 * e)).toFixed(3) + ')';
+  s.querySelectorAll('h2').forEach(h => h.style.transform = z);
+  s.querySelector('.vorn').style.opacity = (1 - klemme((e - 0.04) / 0.2)).toFixed(3);
+  s.classList.toggle('offen', e >= 1);
+  s.querySelector('.band').style.transform = 'translate3d(' + (-klemme((y - s._z) / Math.max(1, s._s)) * s._b).toFixed(1) + 'px,0,0)';
+}
+// Auftakt: Der Stamm des R ist das Tor (ausgemessen: 0,034 bis 0,47 der Buchstabenbreite, Versalhöhe 0,673 em).
+// Der Name wird gelb, die Fahrt geht ins Gelb, der Titelschirm schiebt sich von rechts herein und bleibt dann stehen.
+function titelEin(s) {
+  const hs = [...s.querySelectorAll('h1')], h = hs[0], a = s.querySelector('.a'), komp = s.querySelector('.komp'), iw = innerWidth, ih = innerHeight;
+  hs.forEach(x => x.style.transform = 'none'); komp.style.transform = 'none';
+  const rand = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--rand'));
+  const breite = z => { const r = document.createRange(); r.selectNodeContents(z); return r.getBoundingClientRect().width; };
+  // Name: beide Zeilen gleich groß, die längere bestimmt die Größe
+  const zeilen = [...h.children], alle = hs.map(x => [...x.children]); zeilen.forEach(z => z.style.fontSize = '100px');
+  const ziel = Math.min(iw - 2 * rand, ih * 1.5), f = Math.min(...zeilen.map(z => 100 * ziel / breite(z))), F = f * Math.min(1, ih * 0.8 / (2 * f * 0.8));
+  alle.forEach(zz => zz.forEach(z => z.style.fontSize = F + 'px'));
+  // die große Zeile füllt ihre Spalte
+  const gross = s.querySelector('.gross'); gross.style.fontSize = '100px';
+  gross.style.fontSize = Math.min(100 * gross.clientWidth / Math.max(...[...gross.children].map(breite)), ih * 0.21) + 'px';
+  const rh = h.getBoundingClientRect(), ra = a.getBoundingClientRect();
+  const m = document.createElement('i'); m.style.cssText = 'display:inline-block;width:0;height:0'; a.after(m); const linie = m.getBoundingClientRect().top; m.remove();
+  const x0 = ra.left + ra.width * 0.034, x1 = ra.left + ra.width * 0.47, gx = (x0 + x1) / 2, vh = F * 0.673, gy = linie - vh / 2;
+  hs.forEach(x => x.style.transformOrigin = (gx - rh.left) + 'px ' + (gy - rh.top) + 'px');
+  s._Z = 1.12 * Math.max(Math.max(gx, iw - gx) / ((x1 - x0) / 2), Math.max(gy, ih - gy) / (vh / 2));
+  s._z = ih * 1.5; s._s = ih * 0.5; s._h = ih * 0.35;
+  s.style.height = (ih + s._z + s._s + s._h) + 'px';
+}
+function titelSzene(s, p) {
+  const y = p * (s._z + s._s + s._h), e = klemme(y / s._z), S = Math.pow(s._Z, e * e * (1.6 - 0.6 * e));
+  s.querySelectorAll('h1').forEach(h => h.style.transform = 'scale(' + S.toFixed(3) + ')');
+  s.querySelector('.vorn').style.opacity = (1 - klemme((e - 0.03) / 0.2)).toFixed(3);
+  s.classList.toggle('offen', e >= 1);
+  s.querySelector('.komp').style.transform = 'translate3d(' + ((1 - glatt(klemme((y - s._z * 0.7) / (s._z * 0.3 + s._s)))) * innerWidth).toFixed(1) + 'px,0,0)';
+}
+const sicht = new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? e.target.play().catch(() => {}) : e.target.pause()));
+document.querySelectorAll('video').forEach(v => sicht.observe(v));
+let wartet = false;
+function lauf() {
+  wartet = false; if (ruhig) return;
+  const vh = innerHeight;
+  for (const s of pins) { const r = s.getBoundingClientRect(); if (r.bottom < -vh || r.top > 2 * vh) continue; szene(s, klemme(-r.top / Math.max(1, r.height - vh))); }
+}
+function mass() { if (!ruhig) pins.forEach(einrichten); lauf(); }
+addEventListener('scroll', () => { if (!wartet) { wartet = true; requestAnimationFrame(lauf); } }, { passive: true });
+let breite = innerWidth; addEventListener('resize', () => { if (innerWidth !== breite) { breite = innerWidth; mass(); } else lauf(); });
+document.fonts.ready.then(mass); addEventListener('load', mass);
+</script></body></html>
